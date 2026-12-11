@@ -17,7 +17,7 @@ at upgrade time, and never sees the orders imported afterwards.
 
 ## Requirements
 
-- Shopware `>=6.7 <6.8`, tested with 6.7.16.0
+- Shopware `>=6.7 <6.8`, tested with 6.7.17.0
 - PHP 8.4+
 
 ## What breaks while the references are NULL
